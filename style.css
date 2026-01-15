@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+ 
+      .parent {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .btn-gradient {
+      padding: 12px 28px;
+      font-size: 50px;
+      font-weight: 600;
+      color: #ffffff;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #1e90ff, #00bfff);
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 15px rgba(30, 144, 255, 0.4);
+    }
+
+    .btn-gradient:hover {
+      color: #e0f2ff;
+      background: linear-gradient(135deg, #00bfff, #1e90ff);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(30, 144, 255, 0.6);
+    }
+
+    
+
+    #animation {
+      width: 260px;
+      height: 260px;
+      margin-top: 25px;
+      display: none;
+    }
